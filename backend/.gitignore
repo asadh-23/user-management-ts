@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (Crucial Security!)
+.env
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
